@@ -1,6 +1,9 @@
-# 🏆 LFM2.5 Enterprise Post-Training Pipeline (Three-Stage)
+# Three-Stage Post-Training Pipeline (SFT → DPO → Merge)
 
-> Complete three-stage post-training pipeline for LFM2.5: **SFT → Length-Normalized DPO (β=5.0) → Model Merging** — reproducing and extending the documented LFM post-training recipe.
+> Complete post-training recipe for adapting small language models to enterprise domains: supervised fine-tuning, length-normalized DPO alignment (β=5.0), and SLERP model merging.
+>
+> **Context:** Documents the three-stage approach used for domain adaptation in pharma commercial analytics. Each stage addresses a specific gap: SFT for domain knowledge, DPO for output quality alignment, SLERP merge for preserving general capability.
+
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
