@@ -173,3 +173,11 @@ This pipeline addresses the core enterprise need: take a general-purpose small m
 ## License
 
 MIT
+
+## 📸 Visual Tour
+
+![Training Dynamics](viz/three_stage_training.gif)
+
+![three stage aulation](viz/three_stage_ablation.png)
+
+---
